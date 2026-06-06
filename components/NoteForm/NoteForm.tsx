@@ -1,4 +1,4 @@
-'use clinet';
+'use client';
 
 import { useId } from 'react';
 import css from './NoteForm.module.css';
