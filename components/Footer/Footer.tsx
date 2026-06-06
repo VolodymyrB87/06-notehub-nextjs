@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import css from '../Footer/Foter.module.css';
+import css from '../Footer/Footer.module.css';
 const Footer = () => {
   return (
     <footer className={css.footer}>
